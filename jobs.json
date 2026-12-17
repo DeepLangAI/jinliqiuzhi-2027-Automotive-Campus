@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "from": "2026-11-17",
+  "updated": "2026-12-17",
+  "from": "2026-11-18",
   "jobs": [
     {
       "id": 1209272,
@@ -52,7 +52,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-15T19:48:36.143392"
+      "last_seen_at": "2026-12-16T19:23:11.260768"
     },
     {
       "id": 1209254,
@@ -113,7 +113,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-15T19:50:37.444373"
+      "last_seen_at": "2026-12-16T19:23:11.260768"
     },
     {
       "id": 1206794,
@@ -180,7 +180,7 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-15T19:25:12.257816"
+      "last_seen_at": "2026-12-16T19:23:37.620182"
     },
     {
       "id": 1205228,
@@ -235,7 +235,7 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
+      "last_seen_at": "2026-12-16T20:33:03.492327"
     },
     {
       "id": 1203102,
@@ -292,7 +292,7 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-15T20:40:32.616060"
+      "last_seen_at": "2026-12-16T20:38:30.564774"
     },
     {
       "id": 1205691,
@@ -349,7 +349,7 @@
       ],
       "posted_at": "2026-12-10T12:08:37",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-15T21:44:20.047663"
+      "last_seen_at": "2026-12-16T21:30:19.768166"
     },
     {
       "id": 1205697,
@@ -406,7 +406,7 @@
       ],
       "posted_at": "2026-12-10T10:59:18",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-15T21:44:20.047663"
+      "last_seen_at": "2026-12-16T21:30:19.768166"
     },
     {
       "id": 1205701,
@@ -462,7 +462,7 @@
       ],
       "posted_at": "2026-12-10T10:53:43",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-15T21:44:20.047663"
+      "last_seen_at": "2026-12-16T21:30:19.768166"
     },
     {
       "id": 1203597,
@@ -519,7 +519,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1203595,
@@ -574,7 +574,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1203599,
@@ -632,7 +632,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1203598,
@@ -690,7 +690,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1201290,
@@ -748,7 +748,7 @@
       ],
       "posted_at": "2026-12-09T08:45:42",
       "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-15T21:44:20.047663"
+      "last_seen_at": "2026-12-16T21:30:19.768166"
     },
     {
       "id": 1201292,
@@ -810,7 +810,7 @@
       ],
       "posted_at": "2026-12-09T08:42:57",
       "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-15T21:44:20.047663"
+      "last_seen_at": "2026-12-16T21:30:19.768166"
     },
     {
       "id": 1201188,
@@ -869,7 +869,7 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-15T20:40:32.616060"
+      "last_seen_at": "2026-12-16T20:38:30.564774"
     },
     {
       "id": 1202322,
@@ -928,7 +928,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:12:16",
       "first_seen_at": "2026-12-10T20:10:25.983125",
-      "last_seen_at": "2026-12-15T19:54:41.338436"
+      "last_seen_at": "2026-12-16T19:33:45.353020"
     },
     {
       "id": 1193555,
@@ -994,7 +994,7 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-15T20:40:32.616060"
+      "last_seen_at": "2026-12-16T20:38:30.564774"
     },
     {
       "id": 1192724,
@@ -1051,7 +1051,7 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
+      "last_seen_at": "2026-12-16T20:33:03.492327"
     },
     {
       "id": 1192723,
@@ -1108,7 +1108,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
+      "last_seen_at": "2026-12-16T20:33:03.492327"
     },
     {
       "id": 1185181,
@@ -1171,60 +1171,7 @@
       ],
       "posted_at": "2026-12-02T04:03:32",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-15T19:54:41.338436"
-    },
-    {
-      "id": 1188959,
-      "title": "高级工艺工程师",
-      "company": "比亚迪",
-      "brand": "比亚迪",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://job.byd.com/portal/pc#/social/socialPositionDetails?id=2127970059186872321",
-      "status": "open",
-      "cities": [
-        "温州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "温州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "college",
-      "years_min": 2,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "化学",
-        "材料类",
-        "高分子材料与工程"
-      ],
-      "graduation_requirement": "工作经验：应届硕士生/本科2年/大专3年以上相关工作经验",
-      "major_requirement": "专业要求：化学、材料、高分子等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届硕士生/本科2年/大专3年以上相关工作经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T03:36:12",
-      "first_seen_at": "2026-12-03T17:57:58.346997",
-      "last_seen_at": "2026-12-15T20:05:11.172837"
+      "last_seen_at": "2026-12-16T19:33:45.353020"
     },
     {
       "id": 1185272,
@@ -1275,7 +1222,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-15T19:54:41.338436"
+      "last_seen_at": "2026-12-16T19:33:45.353020"
     },
     {
       "id": 1185263,
@@ -1336,7 +1283,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-15T19:54:41.338436"
+      "last_seen_at": "2026-12-16T19:33:45.353020"
     },
     {
       "id": 1185212,
@@ -1387,7 +1334,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-15T19:54:41.338436"
+      "last_seen_at": "2026-12-16T19:33:45.353020"
     },
     {
       "id": 1188730,
@@ -1455,7 +1402,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
+      "last_seen_at": "2026-12-16T20:33:03.492327"
     },
     {
       "id": 1179022,
@@ -1516,7 +1463,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1179018,
@@ -1576,7 +1523,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1179017,
@@ -1635,7 +1582,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1179014,
@@ -1695,7 +1642,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-15T20:05:26.028227"
+      "last_seen_at": "2026-12-16T19:47:15.056500"
     },
     {
       "id": 1177417,
@@ -1747,7 +1694,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-15T20:49:06.073546"
+      "last_seen_at": "2026-12-16T20:46:40.352916"
     },
     {
       "id": 1177416,
@@ -1799,7 +1746,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-15T20:49:06.073546"
+      "last_seen_at": "2026-12-16T20:46:40.352916"
     },
     {
       "id": 1172459,
@@ -1853,7 +1800,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:54:25.048071",
-      "last_seen_at": "2026-12-15T19:24:03.634145"
+      "last_seen_at": "2026-12-16T19:22:25.494212"
     },
     {
       "id": 1171945,
@@ -1909,7 +1856,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:24:55.682197",
-      "last_seen_at": "2026-12-15T19:08:35.124375"
+      "last_seen_at": "2026-12-16T19:06:16.896922"
     },
     {
       "id": 1166804,
@@ -1963,7 +1910,7 @@
       ],
       "posted_at": "2026-11-24T09:38:20",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
+      "last_seen_at": "2026-12-16T20:33:03.492327"
     },
     {
       "id": 1166805,
@@ -2024,7 +1971,7 @@
       ],
       "posted_at": "2026-11-24T09:37:57",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
+      "last_seen_at": "2026-12-16T20:33:03.492327"
     },
     {
       "id": 1161666,
@@ -2082,7 +2029,7 @@
       ],
       "posted_at": "2026-11-20T16:29:27",
       "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-15T21:52:22.802268"
+      "last_seen_at": "2026-12-16T21:40:22.377665"
     },
     {
       "id": 1161669,
@@ -2139,7 +2086,7 @@
       ],
       "posted_at": "2026-11-20T16:27:24",
       "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-15T21:52:22.802268"
+      "last_seen_at": "2026-12-16T21:40:22.377665"
     },
     {
       "id": 1161672,
@@ -2197,7 +2144,7 @@
       ],
       "posted_at": "2026-11-20T16:24:35",
       "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-15T21:52:22.802268"
+      "last_seen_at": "2026-12-16T21:40:22.377665"
     },
     {
       "id": 1161681,
@@ -2255,7 +2202,7 @@
       ],
       "posted_at": "2026-11-20T14:43:05",
       "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-15T21:52:22.802268"
+      "last_seen_at": "2026-12-16T21:40:22.377665"
     },
     {
       "id": 1161682,
@@ -2313,312 +2260,7 @@
       ],
       "posted_at": "2026-11-20T14:42:00",
       "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-15T21:52:22.802268"
-    },
-    {
-      "id": 1161499,
-      "title": "赛豆科技-总装工艺助理工程师（可实习）【2027届校招】(J21346)",
-      "company": "AIVA汽车",
-      "brand": "AIVA汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LJYGa4pVeaC4lfW8c4eTggi.ico",
-      "company_tags": [],
-      "url": "https://aiva.zhiye.com/campus/detail?jobAdId=9be8d8e7-2dc6-45f8-adac-8d15c9287c70",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类"
-      ],
-      "graduation_requirement": "赛豆科技-总装工艺助理工程师（可实习）【2027届校招】(J21346)",
-      "major_requirement": "机械与汽车相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "机械原理",
-        "汽车制造工艺",
-        "基本机械、电器、自动化知识",
-        "办公软件",
-        "CAD",
-        "CATIA",
-        "Solidworks",
-        "UG",
-        "工艺开发技术文件及资料的编写"
-      ],
-      "posted_at": "2026-11-20T13:47:37",
-      "first_seen_at": "2026-11-20T22:47:33.693585",
-      "last_seen_at": "2026-12-13T19:43:51.185864"
-    },
-    {
-      "id": 1161498,
-      "title": "赛豆科技-尺寸美学助理工程师（可实习）【2027届校招】(J21344)",
-      "company": "赛豆科技",
-      "brand": "赛豆科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LJYGa4pVeaC4lfW8c4eTggi.ico",
-      "company_tags": [],
-      "url": "https://aiva.zhiye.com/campus/detail?jobAdId=c409dad6-ecd5-44e3-bda8-da2ebb4569f5",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "总布置工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械设计制造及其自动化",
-        "工业设计",
-        "车辆工程",
-        "材料科学与工程"
-      ],
-      "graduation_requirement": "赛豆科技-尺寸美学助理工程师（可实习）【2027届校招】(J21344)",
-      "major_requirement": "本科及以上学历，车辆工程、机械设计、工业设计、材料科学与工程等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "整车尺寸控制策略",
-        "GD&T",
-        "四大工艺（冲焊涂总）",
-        "DTS 设计基础知识",
-        "感知质量",
-        "造型美学",
-        "内外饰工艺",
-        "CMF 感知设计",
-        "审美能力",
-        "Office 办公软件"
-      ],
-      "posted_at": "2026-11-20T13:47:37",
-      "first_seen_at": "2026-11-20T22:47:33.693585",
-      "last_seen_at": "2026-12-13T19:43:51.185864"
-    },
-    {
-      "id": 1161497,
-      "title": "赛豆科技-尺寸工程助理工程师（可实习）【2027届校招】(J21342)",
-      "company": "赛豆科技",
-      "brand": "赛豆科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LJYGa4pVeaC4lfW8c4eTggi.ico",
-      "company_tags": [],
-      "url": "https://aiva.zhiye.com/campus/detail?jobAdId=71ac009d-8e26-4ff3-b39b-cf31b2b3a695",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "总布置工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械设计制造及其自动化",
-        "材料成型及控制工程",
-        "车辆工程"
-      ],
-      "graduation_requirement": "赛豆科技-尺寸工程助理工程师（可实习）【2027届校招】(J21342)",
-      "major_requirement": "本科及以上学历，车辆工程、机械设计、材料成型等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "汽车构造",
-        "公差互换性",
-        "工装夹具基础知识",
-        "GD&T",
-        "RPS",
-        "CATIA",
-        "UG"
-      ],
-      "posted_at": "2026-11-20T13:47:37",
-      "first_seen_at": "2026-11-20T22:47:33.693585",
-      "last_seen_at": "2026-12-13T19:43:51.185864"
-    },
-    {
-      "id": 1161501,
-      "title": "赛豆科技-数字化工艺助理工程师（可实习）【2027届校招】(J21341)",
-      "company": "AIVA汽车",
-      "brand": "AIVA汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LJYGa4pVeaC4lfW8c4eTggi.ico",
-      "company_tags": [],
-      "url": "https://aiva.zhiye.com/campus/detail?jobAdId=c771b61d-15f2-4a19-986e-1257756aca4b",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "智能制造工程"
-      ],
-      "graduation_requirement": "赛豆科技-数字化工艺助理工程师（可实习）【2027届校招】(J21341)",
-      "major_requirement": "本科及以上学历，汽车、机械、智能制造等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "汽车制造及数字化工艺设计专业知识",
-        "产线规划与设计",
-        "智能制造规划与开发",
-        "CAD",
-        "CATIA",
-        "Tecnomatix"
-      ],
-      "posted_at": "2026-11-20T13:45:45",
-      "first_seen_at": "2026-11-20T22:47:33.693585",
-      "last_seen_at": "2026-12-13T19:43:51.185864"
-    },
-    {
-      "id": 1161503,
-      "title": "赛豆科技-数字化工艺助理工程师（可实习）【2027届校招】(J21341)",
-      "company": "AIVA汽车",
-      "brand": "AIVA汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LJYGa4pVeaC4lfW8c4eTggi.ico",
-      "company_tags": [],
-      "url": "https://aiva.zhiye.com/campus/detail?jobAdId=d6f1f3e4-3a65-4fda-a348-79be4d60c97d",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "智能制造工程"
-      ],
-      "graduation_requirement": "赛豆科技-数字化工艺助理工程师（可实习）【2027届校招】(J21341)",
-      "major_requirement": "本科及以上学历，汽车、机械、智能制造等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "汽车制造及数字化工艺设计专业知识",
-        "产线规划与设计",
-        "智能制造规划与开发",
-        "CAD",
-        "CATIA",
-        "Tecnomatix"
-      ],
-      "posted_at": "2026-11-20T13:45:05",
-      "first_seen_at": "2026-11-20T22:47:33.693585",
-      "last_seen_at": "2026-12-13T19:43:51.185864"
+      "last_seen_at": "2026-12-16T21:40:22.377665"
     },
     {
       "id": 1156448,
@@ -2699,7 +2341,7 @@
       ],
       "posted_at": "2026-11-19T07:13:21",
       "first_seen_at": "2026-11-19T20:31:32.157438",
-      "last_seen_at": "2026-12-15T19:11:57.378198"
+      "last_seen_at": "2026-12-16T19:11:34.458955"
     },
     {
       "id": 1153063,
@@ -2764,7 +2406,7 @@
       ],
       "posted_at": "2026-11-18T03:39:26.810000",
       "first_seen_at": "2026-11-18T20:38:03.290862",
-      "last_seen_at": "2026-12-15T19:25:12.257816"
+      "last_seen_at": "2026-12-16T19:23:37.620182"
     },
     {
       "id": 1153055,
@@ -2829,438 +2471,7 @@
       ],
       "posted_at": "2026-11-18T03:39:26.810000",
       "first_seen_at": "2026-11-18T20:36:05.894911",
-      "last_seen_at": "2026-12-15T19:24:12.027726"
-    },
-    {
-      "id": 1147729,
-      "title": "整车开发类",
-      "company": "中国重型汽车集团有限公司",
-      "brand": "中国重型汽车集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227451583313479843",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "总布置工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10000,
-      "salary_max": 20000,
-      "skills": [],
-      "posted_at": "2026-11-17T10:48:11",
-      "first_seen_at": "2026-11-17T19:00:19.956593",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
-    },
-    {
-      "id": 1147730,
-      "title": "动力系统开发类",
-      "company": "中国重型汽车集团有限公司",
-      "brand": "中国重型汽车集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227451425406322851",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "动力系统工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10000,
-      "salary_max": 20000,
-      "skills": [],
-      "posted_at": "2026-11-17T10:46:45",
-      "first_seen_at": "2026-11-17T19:00:19.956593",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
-    },
-    {
-      "id": 1147731,
-      "title": "新能源研发类",
-      "company": "中国重型汽车集团有限公司",
-      "brand": "中国重型汽车集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227448880084551835",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "动力系统工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10000,
-      "salary_max": 20000,
-      "skills": [],
-      "posted_at": "2026-11-17T10:21:07",
-      "first_seen_at": "2026-11-17T19:00:19.956593",
-      "last_seen_at": "2026-12-15T20:56:57.242570"
-    },
-    {
-      "id": 1149992,
-      "title": "产品线-赛级高性能技术开发-猛士汽车",
-      "company": "猛士科技（襄阳）有限公司",
-      "brand": "猛士科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dYOZb1cVXkL1HmJhD4uy3z9.ico",
-      "company_tags": [
-        "soe",
-        "foreign"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227444436404013209",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "机械电子工程",
-        "车辆工程",
-        "自动化"
-      ],
-      "graduation_requirement": "按时取得毕业证、学位证、英语四级/六级证书；",
-      "major_requirement": "车辆工程、机械设计（车辆动力学方向）、机械电子工程、自动化 、 控制理论与控制工程、机械类、热能与动力等相关专业等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 13000,
-      "salary_max": 16000,
-      "skills": [
-        "基本汽车知识",
-        "英语四级/六级证书"
-      ],
-      "posted_at": "2026-11-17T00:00:00",
-      "first_seen_at": "2026-11-17T22:14:52.454788",
-      "last_seen_at": "2026-12-15T19:19:19.888150"
-    },
-    {
-      "id": 1149990,
-      "title": "性能开发-整车水管理-猛士汽车",
-      "company": "猛士科技（襄阳）有限公司",
-      "brand": "猛士科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dYOZb1cVXkL1HmJhD4uy3z9.ico",
-      "company_tags": [
-        "soe",
-        "foreign"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227444791292463255",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程"
-      ],
-      "graduation_requirement": "按时取得毕业证、学位证、英语四级/六级证书",
-      "major_requirement": "车辆工程、机械等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 13000,
-      "salary_max": 16000,
-      "skills": [
-        "英语四级/六级证书"
-      ],
-      "posted_at": "2026-11-17T00:00:00",
-      "first_seen_at": "2026-11-17T22:14:52.454788",
-      "last_seen_at": "2026-12-15T19:19:19.888150"
-    },
-    {
-      "id": 1149987,
-      "title": "整车设计-整车开发-猛士汽车",
-      "company": "猛士科技（襄阳）有限公司",
-      "brand": "猛士科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dYOZb1cVXkL1HmJhD4uy3z9.ico",
-      "company_tags": [
-        "soe",
-        "foreign"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227445971301173401",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "总布置工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "车辆工程"
-      ],
-      "graduation_requirement": "按时取得毕业证、学位证、英语四级/六级证书；",
-      "major_requirement": "车辆工程等汽车相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 13000,
-      "salary_max": 16000,
-      "skills": [
-        "英语四级/六级证书",
-        "C1驾驶资质"
-      ],
-      "posted_at": "2026-11-17T00:00:00",
-      "first_seen_at": "2026-11-17T22:14:52.454788",
-      "last_seen_at": "2026-12-15T19:19:19.888150"
-    },
-    {
-      "id": 1149984,
-      "title": "整车设计-能源及电控-猛士汽车",
-      "company": "猛士科技（襄阳）有限公司",
-      "brand": "猛士科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dYOZb1cVXkL1HmJhD4uy3z9.ico",
-      "company_tags": [
-        "soe",
-        "foreign"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227446524966078618",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "动力系统工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "车辆工程",
-        "材料类",
-        "能源动力类",
-        "新能源科学与工程",
-        "智慧能源工程",
-        "人工智能"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "车辆工程、智慧能源、人工智能、电子电气、材料、能源、电化学等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 13000,
-      "salary_max": 16000,
-      "skills": [
-        "英语四级/六级证书",
-        "C1驾驶资质",
-        "电池电化学知识储备"
-      ],
-      "posted_at": "2026-11-17T00:00:00",
-      "first_seen_at": "2026-11-17T22:14:52.454788",
-      "last_seen_at": "2026-12-15T19:19:19.888150"
-    },
-    {
-      "id": 1149983,
-      "title": "整车设计-热管理部品设计-猛士汽车",
-      "company": "猛士科技（襄阳）有限公司",
-      "brand": "猛士科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dYOZb1cVXkL1HmJhD4uy3z9.ico",
-      "company_tags": [
-        "soe",
-        "foreign"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227446712803788953",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车零部件设计",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程"
-      ],
-      "graduation_requirement": "按时取得毕业证、学位证、英语四级/六级证书；",
-      "major_requirement": "车辆工程、机械类、热能与动力等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 13000,
-      "salary_max": 16000,
-      "skills": [
-        "英语四级/六级证书"
-      ],
-      "posted_at": "2026-11-17T00:00:00",
-      "first_seen_at": "2026-11-17T22:14:52.454788",
-      "last_seen_at": "2026-12-15T19:19:19.888150"
+      "last_seen_at": "2026-12-16T19:22:28.232511"
     }
   ]
 }

@@ -1,8 +1,8 @@
 # 2027 汽车校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的汽车方向的校招岗位，共 56 个，每天自动更新。
+最近 30 天企业官网新发布的汽车方向的校招岗位，共 42 个，每天自动更新。
 
-最近更新：2026-12-16（北京时间）
+最近更新：2026-12-17（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_automotive_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -28,19 +28,19 @@
 | 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
 | 汽车 | **本页** | — |
 | 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总](https://github.com/DeepLangAI/jinliqiuzhi-2027-Campus-Jobs) | |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
 
 ## 目录
 
-- [汽车工艺工程师](#汽车工艺工程师)（18）
-- [总布置工程师](#总布置工程师)（7）
+- [汽车工艺工程师](#汽车工艺工程师)（14）
 - [汽车项目管理](#汽车项目管理)（5）
-- [动力系统工程师](#动力系统工程师)（5）
 - [底盘工程师](#底盘工程师)（4）
-- [汽车零部件设计](#汽车零部件设计)（4）
 - [汽车电子工程师](#汽车电子工程师)（3）
+- [总布置工程师](#总布置工程师)（3）
+- [汽车零部件设计](#汽车零部件设计)（3）
 - [内外饰设计工程师](#内外饰设计工程师)（2）
-- [其他](#其他)（8）
+- [汽车设计](#汽车设计)（2）
+- [其他](#其他)（6）
 
 ## 汽车工艺工程师
 
@@ -57,25 +57,9 @@
 | 特斯拉 | 0-2年毕业生-电驱工艺工程师，装配 | 上海 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193555.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江苏永鼎 | 线束工艺工程师 | 苏州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192723.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 一汽铸锻 | 铸造工艺技术员【2027博士招聘】 | 长春 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1185181.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 比亚迪 | 高级工艺工程师 | 温州 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1188959.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北京航天新立科技 | 车辆总装工程师 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172459.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北京航天新立科技 | 车辆总装工程师 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171945.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 绿源集团控股 | 工艺工程师(J11404) | 临沂 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161682.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| AIVA汽车 | 赛豆科技-总装工艺助理工程师（可实习）【2027届校招】(J21346) | 重庆 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161499.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| AIVA汽车 | 赛豆科技-数字化工艺助理工程师（可实习）【2027届校招】(J21341) | 重庆 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161501.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| AIVA汽车 | 赛豆科技-数字化工艺助理工程师（可实习）【2027届校招】(J21341) | 重庆 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161503.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-
-## 总布置工程师
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 特斯拉 | 2027届-尺寸公差工程师-上海 | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201188.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 岚图汽车科技 | 追光-整车多域集成 | 武汉 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 绿源集团控股 | 总布工程师(J11376) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 赛豆科技 | 赛豆科技-尺寸美学助理工程师（可实习）【2027届校招】(J21344) | 重庆 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161498.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 赛豆科技 | 赛豆科技-尺寸工程助理工程师（可实习）【2027届校招】(J21342) | 重庆 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161497.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国重型汽车集团 | 整车开发类 | 济南 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1147729.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 猛士科技 | 整车设计-整车开发-猛士汽车 | 武汉 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 汽车项目管理
 
@@ -87,16 +71,6 @@
 | 蔚来 | 校招 - ONVO 整车项目管理 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153063.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
 | 蔚来 | 校招 - ONVO 整车项目管理 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153055.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
 
-## 动力系统工程师
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 绿源集团控股 | 能源部品工程师(J11373) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 康明斯 | 2027 Early Career - Combustion and Emissions Systems Engineer | 武汉 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156448.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国重型汽车集团 | 动力系统开发类 | 济南 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1147730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国重型汽车集团 | 新能源研发类 | 济南 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1147731.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 猛士科技 | 整车设计-能源及电控-猛士汽车 | 武汉 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149984.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-
 ## 底盘工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
@@ -106,15 +80,6 @@
 | 中国一汽 | 制动开发员【2027博士招聘】 | 长春 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1185212.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%BA%95%E7%9B%98%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国重汽集团柳州运力专用汽车 | 产品技术工艺岗（柳州运力） | 柳州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177416.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%BA%95%E7%9B%98%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
-## 汽车零部件设计
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 北汽集团 | 约束系统工程师(J14512) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
-| 北汽集团 | 灯具工程师(J14511) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
-| 长春众诚汽车设计 | 汽车座椅设计工程师 | 长春 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
-| 猛士科技 | 整车设计-热管理部品设计-猛士汽车 | 武汉 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149983.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
-
 ## 汽车电子工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
@@ -123,6 +88,22 @@
 | 中国一汽 | 高压电气开发员【2027博士招聘】 | 长春 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1185263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北汽集团 | 标定工程师(J14516) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179022.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
+## 总布置工程师
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 特斯拉 | 2027届-尺寸公差工程师-上海 | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201188.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 岚图汽车科技 | 追光-整车多域集成 | 武汉 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 绿源集团控股 | 总布工程师(J11376) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%80%BB%E5%B8%83%E7%BD%AE%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+
+## 汽车零部件设计
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 北汽集团 | 约束系统工程师(J14512) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
+| 北汽集团 | 灯具工程师(J14511) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
+| 长春众诚汽车设计 | 汽车座椅设计工程师 | 长春 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1) |
+
 ## 内外饰设计工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
@@ -130,17 +111,22 @@
 | 特斯拉 | 2027届-机械设计外饰工程师-上海 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203102.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%86%85%E5%A4%96%E9%A5%B0%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北汽集团 | 外饰工程师(J14510) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179014.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%86%85%E5%A4%96%E9%A5%B0%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
+## 汽车设计
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 中国重汽集团柳州运力专用汽车 | 产品设计岗（柳州运力） | 柳州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%AE%BE%E8%AE%A1) |
+| 绿源集团控股 | 整车开发工程师(J11405) | 临沂 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%AE%BE%E8%AE%A1) |
+
 ## 其他
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 北京现代汽车 | 试制试验(J13735) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203597.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=other) |
-| 猛士科技 | 产品线-赛级高性能技术开发-猛士汽车 | 武汉 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149992.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=other) |
-| 猛士科技 | 性能开发-整车水管理-猛士汽车 | 武汉 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149990.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=other) |
-| 中国重汽集团柳州运力专用汽车 | 产品设计岗（柳州运力） | 柳州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%AE%BE%E8%AE%A1) |
-| 绿源集团控股 | 整车开发工程师(J11405) | 临沂 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%AE%BE%E8%AE%A1) |
 | 长春众诚汽车设计 | 汽车车身设计工程师 | 长春 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E8%BD%A6%E8%BA%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 绿源集团控股 | 项目管理师(J11370) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E8%BD%A6%E8%BA%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 绿源集团控股 | 能源部品工程师(J11373) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 康明斯 | 2027 Early Career - Combustion and Emissions Systems Engineer | 武汉 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156448.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江苏永鼎 | 线束开发工程师 | 苏州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192724.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E7%BA%BF%E6%9D%9F%E8%AE%BE%E8%AE%A1) |
 
 ## 说明
