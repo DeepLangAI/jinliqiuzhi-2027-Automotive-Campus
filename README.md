@@ -1,8 +1,8 @@
 # 2027 汽车校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的汽车方向的校招岗位，共 42 个，每天自动更新。
+最近 30 天企业官网新发布的汽车方向的校招岗位，共 40 个，每天自动更新。
 
-最近更新：2026-12-17（北京时间）
+最近更新：2026-12-18（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_automotive_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -33,9 +33,9 @@
 ## 目录
 
 - [汽车工艺工程师](#汽车工艺工程师)（14）
-- [汽车项目管理](#汽车项目管理)（5）
 - [底盘工程师](#底盘工程师)（4）
 - [汽车电子工程师](#汽车电子工程师)（3）
+- [汽车项目管理](#汽车项目管理)（3）
 - [总布置工程师](#总布置工程师)（3）
 - [汽车零部件设计](#汽车零部件设计)（3）
 - [内外饰设计工程师](#内外饰设计工程师)（2）
@@ -61,16 +61,6 @@
 | 北京航天新立科技 | 车辆总装工程师 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171945.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 绿源集团控股 | 工艺工程师(J11404) | 临沂 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161682.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
-## 汽车项目管理
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 零跑汽车 | 校招-BOM工程师(J18611) | 杭州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1205691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
-| 北京现代汽车 | 新车型开发管理(J13732) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203595.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
-| 中国一汽 | 【2027校招】研发-产品对标工程师 | 天津 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1202322.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
-| 蔚来 | 校招 - ONVO 整车项目管理 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153063.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
-| 蔚来 | 校招 - ONVO 整车项目管理 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153055.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
-
 ## 底盘工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
@@ -87,6 +77,14 @@
 | 蔚来 | 校招-HIL测试工程师 | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国一汽 | 高压电气开发员【2027博士招聘】 | 长春 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1185263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北汽集团 | 标定工程师(J14516) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179022.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+
+## 汽车项目管理
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 零跑汽车 | 校招-BOM工程师(J18611) | 杭州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1205691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
+| 北京现代汽车 | 新车型开发管理(J13732) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203595.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
+| 中国一汽 | 【2027校招】研发-产品对标工程师 | 天津 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1202322.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E6%B1%BD%E8%BD%A6%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86) |
 
 ## 总布置工程师
 
