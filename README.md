@@ -1,8 +1,8 @@
 # 2027 汽车校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的汽车方向的校招岗位，共 40 个，每天自动更新。
+最近 30 天企业官网新发布的汽车方向的校招岗位，共 39 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_automotive_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -58,7 +58,7 @@
 - [汽车零部件设计](#汽车零部件设计)（3）
 - [内外饰设计工程师](#内外饰设计工程师)（2）
 - [汽车设计](#汽车设计)（2）
-- [其他](#其他)（6）
+- [其他](#其他)（5）
 
 ## 汽车工艺工程师
 
@@ -141,9 +141,8 @@
 | 北京现代汽车 | 试制试验(J13735) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203597.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=other) |
 | 长春众诚汽车设计 | 汽车车身设计工程师 | 长春 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E8%BD%A6%E8%BA%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 绿源集团控股 | 项目管理师(J11370) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E8%BD%A6%E8%BA%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 绿源集团控股 | 能源部品工程师(J11373) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 康明斯 | 2027 Early Career - Combustion and Emissions Systems Engineer | 武汉 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156448.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江苏永鼎 | 线束开发工程师 | 苏州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192724.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E7%BA%BF%E6%9D%9F%E8%AE%BE%E8%AE%A1) |
+| 绿源集团控股 | 能源部品工程师(J11373) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_automotive_campus&utm_content=%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 说明
 
